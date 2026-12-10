@@ -55,9 +55,59 @@
         "title": "Humanities 11th - NIRBHAY (26-27)"
     },
     {
+        "id": "229",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/2612865_125_Class-8th-Nirmaan-Term-II-App-Banners09.jpg",
+        "title": "NIRMAAN Term II | Class 8 lFoundation Program"
+    },
+    {
+        "id": "228",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6967602_125_Class-7th-Nirmaan-Term-II-App-Banners09.jpg",
+        "title": "NIRMAAN-Term-II-Class-7-lFoundation-Program"
+    },
+    {
         "id": "227",
         "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/5386302_125_ChatGPT%20Image%20Oct%204%2C%202026%2C%2008_35_37%20PM.png",
         "title": "Sample Paper Solutions"
+    },
+    {
+        "id": "224",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/5136890_125_Class%2012th%20Commerce.png",
+        "title": "Class 12th Commerce"
+    },
+    {
+        "id": "223",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6969105_125_Class%2011th%20Commerce.png",
+        "title": "Class 11th Commerce"
+    },
+    {
+        "id": "219",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6151754_125_Class%2012th%20Science.png",
+        "title": "Class 12th Science"
+    },
+    {
+        "id": "218",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/4863083_125_Class%2012th%20Humanities.png",
+        "title": "Class 12th Humanities"
+    },
+    {
+        "id": "217",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/4101801_125_Class%2011th%20Science.png",
+        "title": "Class 11th Science"
+    },
+    {
+        "id": "216",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/4938269_125_Class%2011th%20Humanities.png",
+        "title": "Class 11th Humanities"
+    },
+    {
+        "id": "215",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7697438_125_App%20Banners%20Class%2010th%20FREE%20Courses09.png",
+        "title": "Free Course - Class 10th"
+    },
+    {
+        "id": "214",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/867330_125_App%20Banners%20Class%209th%20FREE%20Courses09.png",
+        "title": "Free Course - Class 9th"
     },
     {
         "id": "206",
@@ -70,29 +120,29 @@
         "title": "NIRMAAN : Class 7"
     },
     {
-        "id": "228",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6967602_125_Class-7th-Nirmaan-Term-II-App-Banners09.jpg",
-        "title": "NIRMAAN-Term-II-Class-7-lFoundation-Program"
-    },
-    {
-        "id": "177",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6956338_125_Nirbhay%20Batch%20Class%208th%20App%20Banners09.jpg",
-        "title": "NIRMAAN BATCH CLASS 8TH 2026-27"
-    },
-    {
         "id": "193",
         "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/2410521_125_Nirmaan%202.0%20Batch%20Class%208th%20App%20Banners09.png.jpg",
         "title": "NIRMAAN 2.0 BATCH Class 8th"
     },
     {
-        "id": "229",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/2612865_125_Class-8th-Nirmaan-Term-II-App-Banners09.jpg",
-        "title": "NIRMAAN Term II | Class 8 lFoundation Program"
+        "id": "192",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7718044_125_Olympaid%20Combo%20App%20Banners09%20%281%29.png",
+        "title": "IOQM + NSEJS + SEHSS (CRASH COURSE)"
     },
     {
-        "id": "178",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/4330317_125_9th%20aarambh%202.0%20banner%20app%202.jpg",
-        "title": "AARAMBH 2.0 9th BATCH 26-27"
+        "id": "191",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7402474_125_Olympaid%20NSEJS%2BSEHSS%20App%20Banners09.png",
+        "title": "NSEJS + SEHSS CRASH COURSE"
+    },
+    {
+        "id": "190",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/3074115_125_Olympaid%20IOQM%20App%20Banners09.png",
+        "title": "IOQM - CRASH COURSE"
+    },
+    {
+        "id": "183",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/1583344_125_Nirmaan%20Summer%20Camp%20App%20Banners09%20%281%29.jpg",
+        "title": "NIRMAAN Summer Camp 2026"
     },
     {
         "id": "179",
@@ -100,24 +150,34 @@
         "title": "AARAMBH 2.0 PLUS 9th BATCH 26-27"
     },
     {
+        "id": "178",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/4330317_125_9th%20aarambh%202.0%20banner%20app%202.jpg",
+        "title": "AARAMBH 2.0 9th BATCH 26-27"
+    },
+    {
+        "id": "177",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6956338_125_Nirbhay%20Batch%20Class%208th%20App%20Banners09.jpg",
+        "title": "NIRMAAN BATCH CLASS 8TH 2026-27"
+    },
+    {
         "id": "176",
         "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/356423_125_10th%20aarambh%202.0%20banner%20app%202.jpg",
         "title": "AARAMBH 2.0 10th BATCH 26-27"
     },
     {
-        "id": "107",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7450443_125_Science%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
-        "title": "Science (PCMB) 11th - PRARAMBH 2.0 ( 2026-27 )"
+        "id": "124",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/721208_125_Commerce%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
+        "title": "CUET (COMMERCE) 2026-27"
     },
     {
-        "id": "108",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/498047_125_Commerce%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
-        "title": "Commerce 11th - PRARAMBH 2.0 ( 2026-27 )"
+        "id": "123",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6877813_125_Humanities%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
+        "title": "CUET (HUMANITIES) 2026-27"
     },
     {
-        "id": "109",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6568182_125_Humanites%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
-        "title": "Humanities 11th - PRARAMBH 2.0 ( 2026-27 )"
+        "id": "122",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/346473_125_Science%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
+        "title": "CUET (SCIENCE) 2026-27"
     },
     {
         "id": "112",
@@ -125,24 +185,34 @@
         "title": "Science (PCMB) 11th - PRARAMBH PLUS 2.0 ( 2026-27)"
     },
     {
-        "id": "110",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/5668039_125_Commerce%20Prarambh%202.0%20Plus%20Batch%20Class%2011th%20App%20Banners.jpg",
-        "title": "Commerce 11th - PRARAMBH PLUS 2.0 ( 2026-27)"
-    },
-    {
         "id": "111",
         "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/5345603_125_Humanities%20Prarambh%202.0%20Plus%20Batch%20Class%2011th%20App%20Banners.jpg",
         "title": "Humanities 11th - PRARAMBH PLUS 2.0 ( 2026-27)"
     },
     {
-        "id": "101",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/379913_125_Commerce%20Prarambh%202.0%20Batch%20Class%2012th%20App%20Banners.jpg",
-        "title": "Commerce 12th - PRARAMBH 2.0 (2026-27)"
+        "id": "110",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/5668039_125_Commerce%20Prarambh%202.0%20Plus%20Batch%20Class%2011th%20App%20Banners.jpg",
+        "title": "Commerce 11th - PRARAMBH PLUS 2.0 ( 2026-27)"
     },
     {
-        "id": "103",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/1153510_125_Science%20Prarambh%202.0%20Batch%20Class%2012th%20App%20Banners.jpg",
-        "title": "Science (PCMB) 12th - PRARAMBH 2.0 (2026-27)"
+        "id": "109",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6568182_125_Humanites%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
+        "title": "Humanities 11th - PRARAMBH 2.0 ( 2026-27 )"
+    },
+    {
+        "id": "108",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/498047_125_Commerce%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
+        "title": "Commerce 11th - PRARAMBH 2.0 ( 2026-27 )"
+    },
+    {
+        "id": "107",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7450443_125_Science%20Prarambh%202.0%20Batch%20Class%2011th%20App%20Banners.jpg",
+        "title": "Science (PCMB) 11th - PRARAMBH 2.0 ( 2026-27 )"
+    },
+    {
+        "id": "106",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/3207649_125_IMG_5291.jpeg",
+        "title": "HUMANITIES 12TH - PRARAMBH PRO 2026-27"
     },
     {
         "id": "105",
@@ -155,109 +225,19 @@
         "title": "SCIENCE (PCMB) 12TH - PRARAMBH PRO 2026-27"
     },
     {
+        "id": "103",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/1153510_125_Science%20Prarambh%202.0%20Batch%20Class%2012th%20App%20Banners.jpg",
+        "title": "Science (PCMB) 12th - PRARAMBH 2.0 (2026-27)"
+    },
+    {
         "id": "102",
         "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7402116_125_Commerce%20Prarambh%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
         "title": "COMMERCE 12TH - PRARAMBH PRO 2026-27"
     },
     {
-        "id": "106",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/3207649_125_IMG_5291.jpeg",
-        "title": "HUMANITIES 12TH - PRARAMBH PRO 2026-27"
-    },
-    {
-        "id": "122",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/346473_125_Science%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
-        "title": "CUET (SCIENCE) 2026-27"
-    },
-    {
-        "id": "123",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/6877813_125_Humanities%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
-        "title": "CUET (HUMANITIES) 2026-27"
-    },
-    {
-        "id": "124",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/721208_125_Commerce%20CUET%20Batch%20Class%2012th%20PRO%20App%20Banners.jpg",
-        "title": "CUET (COMMERCE) 2026-27"
-    },
-    {
-        "id": "183",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/1583344_125_Nirmaan%20Summer%20Camp%20App%20Banners09%20%281%29.jpg",
-        "title": "NIRMAAN Summer Camp 2026"
-    },
-    {
-        "id": "190",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/3074115_125_Olympaid%20IOQM%20App%20Banners09.png",
-        "title": "IOQM - CRASH COURSE"
-    },
-    {
-        "id": "191",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7402474_125_Olympaid%20NSEJS%2BSEHSS%20App%20Banners09.png",
-        "title": "NSEJS + SEHSS CRASH COURSE"
-    },
-    {
-        "id": "192",
-        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/7718044_125_Olympaid%20Combo%20App%20Banners09%20%281%29.png",
-        "title": "IOQM + NSEJS + SEHSS (CRASH COURSE)"
-    },
-    {
-        "id": "62",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/285939929246_10th%20aarambh%202.0%20banner%20app.jpg",
-        "title": "AARAMBH 2.0 10TH BATCH 2025-26"
-    },
-    {
-        "id": "64",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/152792333113_9th%20aarambh%202.0%20banner%20app.jpg",
-        "title": "AARAMBH 2.0 9TH BATCH 2025-26"
-    },
-    {
-        "id": "78",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/626308539904_abhay%2010th%20banner%20app%202026.png",
-        "title": "ABHAY 10TH BATCH 2025-26"
-    },
-    {
-        "id": "81",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/151836440589_abhay%209th%20banner%20app%202026.png",
-        "title": "ABHAY 9TH BATCH 2025-26"
-    },
-    {
-        "id": "85",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/443372940688_Nirbhay%20Class%2011th%20Science.jpg",
-        "title": "SCIENCE 11TH (PCMB) - NIRBHAY 2025-26"
-    },
-    {
-        "id": "86",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/194079640690_Nirbhay%20Class%2012th%20Science.jpg",
-        "title": "SCIENCE 12TH (PCMB) - NIRBHAY 2025-26"
-    },
-    {
-        "id": "87",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/552700840691_Nirbhay%20Class%2011th%20Humanities.jpg",
-        "title": "HUMANITIES 11TH - NIRBHAY 2025-26"
-    },
-    {
-        "id": "88",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/547817640692_Nirbhay%20Class%2012th%20Humanities.jpg",
-        "title": "HUMANITIES 12TH - NIRBHAY 2025-26"
-    },
-    {
-        "id": "89",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/782676440693_Nirbhay%20Class%2011th%20Commerce.jpg",
-        "title": "COMMERCE 11TH - NIRBHAY 2025-26"
-    },
-    {
-        "id": "90",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/637993340694_Nirbhay%20Class%2012th%20Commerce.jpg",
-        "title": "COMMERCE 12TH - NIRBHAY 2025-26"
-    },
-    {
-        "id": "91",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/770214940695_WhatsApp%20Image%202025-11-23%20at%2018.46.10.jpeg",
-        "title": "COMMERCE NIRBHAY PRO 2025-26"
-    },
-    {
-        "id": "92",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/466570440696_Nirbhay%20Science%20CUET09.jpg",
-        "title": "SCIENCE NIRBHAY PRO 2025-26"
+        "id": "101",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/uploads/courses/thumbnail/379913_125_Commerce%20Prarambh%202.0%20Batch%20Class%2012th%20App%20Banners.jpg",
+        "title": "Commerce 12th - PRARAMBH 2.0 (2026-27)"
     },
     {
         "id": "93",
@@ -265,19 +245,79 @@
         "title": "HUMANITIES NIRBHAY PRO 2025-26"
     },
     {
-        "id": "53",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/216113028517_Prarambh%20BATCh%20Humanities%2011.png",
-        "title": "PRARAMBH HUMANITIES 11TH 2025-26"
+        "id": "92",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/466570440696_Nirbhay%20Science%20CUET09.jpg",
+        "title": "SCIENCE NIRBHAY PRO 2025-26"
     },
     {
-        "id": "55",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/183130728609_Prarambh%20BATCh%20Science%20Class%2011.png",
-        "title": "PRARAMBH SCIENCE 11TH (PCMB) 2025-26"
+        "id": "91",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/770214940695_WhatsApp%20Image%202025-11-23%20at%2018.46.10.jpeg",
+        "title": "COMMERCE NIRBHAY PRO 2025-26"
     },
     {
-        "id": "56",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/737975028610_Prarambh%20BATCh%20Commerce%2011.png",
-        "title": "PRARAMBH COMMERCE 11TH 2025-26"
+        "id": "90",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/637993340694_Nirbhay%20Class%2012th%20Commerce.jpg",
+        "title": "COMMERCE 12TH - NIRBHAY 2025-26"
+    },
+    {
+        "id": "89",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/782676440693_Nirbhay%20Class%2011th%20Commerce.jpg",
+        "title": "COMMERCE 11TH - NIRBHAY 2025-26"
+    },
+    {
+        "id": "88",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/547817640692_Nirbhay%20Class%2012th%20Humanities.jpg",
+        "title": "HUMANITIES 12TH - NIRBHAY 2025-26"
+    },
+    {
+        "id": "87",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/552700840691_Nirbhay%20Class%2011th%20Humanities.jpg",
+        "title": "HUMANITIES 11TH - NIRBHAY 2025-26"
+    },
+    {
+        "id": "86",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/194079640690_Nirbhay%20Class%2012th%20Science.jpg",
+        "title": "SCIENCE 12TH (PCMB) - NIRBHAY 2025-26"
+    },
+    {
+        "id": "85",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/443372940688_Nirbhay%20Class%2011th%20Science.jpg",
+        "title": "SCIENCE 11TH (PCMB) - NIRBHAY 2025-26"
+    },
+    {
+        "id": "84",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/540/admin_v1/bundle_management/course/777873140606_Abhay_Bihar_Board_(1).png",
+        "title": "Bihar Board ABHAY 10th(हिंदी माध्यम)"
+    },
+    {
+        "id": "83",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/540/admin_v1/bundle_management/course/641788840605_Abhay_UP_Board_(1).png",
+        "title": "UP Board ABHAY 10th (हिंदी माध्यम)"
+    },
+    {
+        "id": "81",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/151836440589_abhay%209th%20banner%20app%202026.png",
+        "title": "ABHAY 9TH BATCH 2025-26"
+    },
+    {
+        "id": "78",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/626308539904_abhay%2010th%20banner%20app%202026.png",
+        "title": "ABHAY 10TH BATCH 2025-26"
+    },
+    {
+        "id": "64",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/152792333113_9th%20aarambh%202.0%20banner%20app.jpg",
+        "title": "AARAMBH 2.0 9TH BATCH 2025-26"
+    },
+    {
+        "id": "62",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/285939929246_10th%20aarambh%202.0%20banner%20app.jpg",
+        "title": "AARAMBH 2.0 10TH BATCH 2025-26"
+    },
+    {
+        "id": "59",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/205624828613_Prarambh%20BATCh%20Humanities%2012.jpg",
+        "title": "PRARAMBH HUMANITIES 12TH 2025-26"
     },
     {
         "id": "58",
@@ -290,8 +330,33 @@
         "title": "PRARAMBH COMMERCE 12TH 2025-26"
     },
     {
-        "id": "59",
-        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/205624828613_Prarambh%20BATCh%20Humanities%2012.jpg",
-        "title": "PRARAMBH HUMANITIES 12TH 2025-26"
+        "id": "56",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/737975028610_Prarambh%20BATCh%20Commerce%2011.png",
+        "title": "PRARAMBH COMMERCE 11TH 2025-26"
+    },
+    {
+        "id": "55",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/183130728609_Prarambh%20BATCh%20Science%20Class%2011.png",
+        "title": "PRARAMBH SCIENCE 11TH (PCMB) 2025-26"
+    },
+    {
+        "id": "53",
+        "banner": "https://dxixtlyravvxx.cloudfront.net/540/admin_v1/bundle_management/course/216113028517_Prarambh%20BATCh%20Humanities%2011.png",
+        "title": "PRARAMBH HUMANITIES 11TH 2025-26"
+    },
+    {
+        "id": "39",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/540/admin_v1/bundle_management/course/78589124373_67499f10f203a_abhay_9th_new__(1).png",
+        "title": "Class 9th - Abhay Batch"
+    },
+    {
+        "id": "35",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/540/admin_v1/bundle_management/course/667423824369_IMG_9619.png",
+        "title": "Class 10th - Abhay Batch (Without Bhramastra)"
+    },
+    {
+        "id": "28",
+        "banner": "https://dylnd2lqy6eys.cloudfront.net/540/admin_v1/bundle_management/course/405140518483_final2.0.jpg",
+        "title": "LIVE INTERACTIVE AARAMBH 2.O"
     }
 ]
